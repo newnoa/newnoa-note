@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+.vscode/
+.local
+.env
+.env.*
+!.env.example
+*.log
+node_modules/
+dist/
+build/
+coverage/
+.taste-skill/
+.hallmark/
