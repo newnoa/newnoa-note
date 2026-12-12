@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" width="600" height="310" role="img" aria-labelledby="title desc">
+  <title id="title">从群组笔记到外部知识服务</title>
+  <desc id="desc">自己的实验记录与组员分享的记录，经授权汇入同一知识库。外部应用和 Agent 可以调用检索或模型问答服务。</desc>
+  <defs>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".9" fill="#91afa3"/></pattern>
+    <marker id="tip" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1 7 4 1 7" stroke="#167c66" fill="none"/></marker>
+    <linearGradient id="cover" x2="1" y2="1"><stop stop-color="#23886f"/><stop offset="1" stop-color="#0c493d"/></linearGradient>
+    <g id="page"><path d="M0 0H48L62 14V73H0Z" fill="#fffef8" stroke="#547d72" stroke-width="1.6"/><path d="M48 1V15H61M11 26H48M11 36H35" fill="none" stroke="#547d72" stroke-width="2"/></g>
+    <style>text{font:18px system-ui,sans-serif;text-anchor:middle;fill:#173f35} .wire{stroke:#167c66;stroke-width:2;fill:none;marker-end:url(#tip)}.signal{stroke-dasharray:6 5}@media(prefers-reduced-motion:no-preference){.signal{animation:flow 2s linear infinite}@keyframes flow{to{stroke-dashoffset:-44}}}</style>
+  </defs>
+  <rect width="600" height="310" rx="16" fill="url(#grid)" opacity=".38"/>
+  <use href="#page" x="52" y="24"/><use href="#page" x="52" y="174"/>
+  <path d="M63 85 75 72 87 77 104 62M64 235H101M64 222H94" stroke="#15745d" stroke-width="2" fill="none"/>
+  <text x="83" y="125">我的实验本</text><text x="83" y="275">组员分享</text>
+  <path class="wire" d="M126 66H159Q175 66 175 82V135Q175 150 191 150H233"/>
+  <path class="wire" d="M126 218H159Q175 218 175 202V165Q175 150 191 150H233"/>
+  <circle cx="175" cy="150" r="7" fill="#f4bd70" stroke="#167c66" stroke-width="2"/>
+  <rect x="253" y="92" width="110" height="98" rx="14" fill="#cde2d7" stroke="#147d68"/>
+  <rect x="247" y="99" width="110" height="98" rx="14" fill="#f6f9f1" stroke="#147d68"/>
+  <rect x="241" y="106" width="110" height="98" rx="14" fill="url(#cover)"/>
+  <path d="M264 132Q283 127 296 138Q309 127 328 132V172Q310 167 296 178Q282 167 264 172ZM296 138V178" fill="none" stroke="#fffef8" stroke-width="2.3"/>
+  <text x="299" y="237" style="font-weight:600">LLM Wiki</text>
+  <path class="wire signal" d="M373 150H399Q415 150 415 134V83Q415 67 431 67H468"/>
+  <path class="wire signal" d="M373 150H399Q415 150 415 166V211Q415 227 431 227H468"/>
+  <rect x="478" y="40" width="104" height="54" rx="12" fill="#f4fbf6" stroke="#147d68"/>
+  <rect x="478" y="200" width="104" height="54" rx="12" fill="#f4fbf6" stroke="#147d68"/>
+  <text x="530" y="74">API</text><text x="530" y="234">MCP</text>
+  <text x="530" y="123">外部应用</text><text x="530" y="283">外部 Agent</text>
+</svg>
