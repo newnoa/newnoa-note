@@ -63,4 +63,4 @@
 
 ## 许可证
 
-由新诺雅科技（上海）有限责任公司维护。项目采用 [MIT License](LICENSE)。
+项目采用 [MIT License](LICENSE)。
